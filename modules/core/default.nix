@@ -8,6 +8,7 @@
     ./bluetooth.nix
     ./boot.nix
     ./editor.nix
+    ./flatpak.nix
     ./gamemode.nix
     ./greetd.nix
     ./locale.nix
