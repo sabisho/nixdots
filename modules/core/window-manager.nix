@@ -14,6 +14,7 @@
   xdg.portal = {
     enable = true;
     extraPortals = with pkgs; [
+      inputs.luciole.packages.${pkgs.stdenv.hostPlatform.system}.default
       # xdg-desktop-portal-gnome
       xdg-desktop-portal-gtk
     ];

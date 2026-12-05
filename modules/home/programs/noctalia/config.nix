@@ -132,7 +132,10 @@
       temperature_night = 5000;
     };
 
-    notification.background_opacity = 0.5;
+    notification = {
+      background_opacity = 0.5;
+      layer = "overlay";
+    };
 
     osd = {
       background_opacity = 0.5;
@@ -178,6 +181,7 @@
           "gtk3"
           "gtk4"
           "kitty"
+          "luciole"
           "niri"
           "qt"
           "starship"

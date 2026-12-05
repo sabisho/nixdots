@@ -41,7 +41,7 @@
 
         # Default Opening in files.
         # "inode/directory" = "org.gnome.Nautilus.desktop";
-        "inode/directory" = "thunar.desktop";
+        "inode/directory" = "dev.noctalia.luciole.desktop";
 
         # Torrent Clients
         "application/x-bittorrent" = "qbittorrent.desktop";

@@ -21,6 +21,7 @@
     ./gaming
     ./git
     ./kitty
+    ./luciole
     ./mpd
     ./mpv
     ./newsraft

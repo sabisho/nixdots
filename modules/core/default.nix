@@ -3,7 +3,7 @@
     ./appimages.nix
     # ./gamescope.nix
     # ./stylix.nix
-    ./thunar.nix
+    ./luciole.nix
     # ./virtualization.nix
     ./bluetooth.nix
     ./boot.nix

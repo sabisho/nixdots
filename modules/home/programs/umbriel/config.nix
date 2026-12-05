@@ -87,7 +87,7 @@
         repeat = false;
       };
       "Mod+B" = "spawn noctalia msg bar-toggle";
-      "Mod+E" = "spawn thunar";
+      "Mod+E" = "spawn luciole";
       "Mod+C" = "spawn noctalia msg panel-toggle clipboard";
       "Mod+Backspace" = "spawn noctalia msg panel-toggle session";
 
@@ -282,7 +282,7 @@
           "^steam$"
           "^org\\.pulseaudio\\.pavucontrol$"
           "^waypaper$"
-          "^thunar$"
+          "^dev\\.noctalia\\.luciole-chooser$"
           "^org\\.gnome\\.FileRoller$"
         ];
         default_floating = true;
