@@ -144,7 +144,6 @@
     };
 
     plugin_settings."noctalia/wallhaven" = {
-      api_key = "REMOVED";
       download_dir = "${config.home.homeDirectory}/Pictures/Wallpapers";
     };
 
@@ -156,10 +155,9 @@
 
     shell = {
       app_icon_color = "on_surface";
-      avatar_path = "${config.home.homeDirectory}/nixdots/modules/home/programs/noctalia/configs/Rusty-Friend.png";
+      avatar_path = "${./configs/Rusty-Friend.png}";
       corner_radius_scale = 2.0;
       font_family = "Adwaita Sans";
-      niri_overview_type_to_launch_enabled = true;
       password_style = "random";
       polkit_agent = true;
       screen_time_enabled = true;
@@ -182,7 +180,6 @@
           "gtk4"
           "kitty"
           "luciole"
-          "niri"
           "qt"
           "starship"
           "umbriel"
@@ -202,15 +199,20 @@
           input_path = "$XDG_CONFIG_HOME/noctalia/templates/yomu-theme.toml.template";
           output_path = "$XDG_CONFIG_HOME/yomu/themes.toml";
         };
+        user.papirus = {
+          input_path = "$XDG_CONFIG_HOME/noctalia/templates/papirus-colors.template";
+          output_path = "$XDG_CONFIG_HOME/noctalia/papirus-colors";
+          post_hook = "bash $XDG_CONFIG_HOME/noctalia/templates/papirus-recolor.sh";
+        };
       };
     };
 
     wallpaper = {
-      directory = "${config.home.homeDirectory}/nixdots/Wallpapers";
+      directory = "${../../../../Wallpapers}";
       transition_on_startup = true;
-      default.path = "${config.home.homeDirectory}/nixdots/Wallpapers/Green-Sky.jpg";
-      last.path = "${config.home.homeDirectory}/nixdots/Wallpapers/Green-Sky.jpg";
-      monitors.eDP-1.path = "${config.home.homeDirectory}/nixdots/Wallpapers/Green-Sky.jpg";
+      default.path = "${../../../../Wallpapers/Green-Sky.jpg}";
+      last.path = "${../../../../Wallpapers/Green-Sky.jpg}";
+      monitors.eDP-1.path = "${../../../../Wallpapers/Green-Sky.jpg}";
     };
 
     widget = {

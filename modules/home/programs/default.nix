@@ -25,7 +25,6 @@
     ./mpd
     ./mpv
     ./newsraft
-    ./niri
     ./noctalia
     ./picard
     ./qbittorrent

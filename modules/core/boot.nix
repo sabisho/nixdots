@@ -15,12 +15,12 @@
         };
         style = {
           wallpapers = [
-            "/home/${username}/nixdots/Wallpapers/Japan.jpg"
-            "/home/${username}/nixdots/Wallpapers/Joyboy.png"
-            "/home/${username}/nixdots/Wallpapers/KCD-2.jpg"
-            "/home/${username}/nixdots/Wallpapers/Mandalorian.jpg"
-            "/home/${username}/nixdots/Wallpapers/Specs_Woman.jpg"
-            "/home/${username}/nixdots/Wallpapers/Witcher-3.jpg"
+            ../../Wallpapers/Japan.jpg
+            ../../Wallpapers/Joyboy.png
+            ../../Wallpapers/KCD-2.jpg
+            ../../Wallpapers/Mandalorian.jpg
+            ../../Wallpapers/Specs_Woman.jpg
+            ../../Wallpapers/Witcher-3.jpg
           ];
         };
         extraEntries = ''

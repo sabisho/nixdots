@@ -1,11 +1,11 @@
-{
+{config, ...}: {
   qt = {
     enable = true;
     platformTheme.name = "qtct";
   };
   xdg.configFile."qt6ct/qt6ct.conf".text = ''
     [Appearance]
-    color_scheme_path=/home/sabisho/.config/qt6ct/colors/noctalia.conf
+    color_scheme_path=${config.xdg.configHome}/qt6ct/colors/noctalia.conf
     custom_palette=true
     icon_theme=Papirus-Dark
     standard_dialogs=xdgdesktopportal
@@ -40,7 +40,7 @@
 
   xdg.configFile."qt5ct/qt5ct.conf".text = ''
     [Appearance]
-    color_scheme_path=/home/sabisho/.config/qt5ct/colors/noctalia.conf
+    color_scheme_path=${config.xdg.configHome}/qt5ct/colors/noctalia.conf
     custom_palette=true
     icon_theme=Papirus-Dark
     standard_dialogs=default

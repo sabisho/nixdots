@@ -60,12 +60,6 @@
         type = "laptop";
         profile = "nvidia-prime";
       };
-
-      Aeirith = {
-        hostname = "Aeirith";
-        type = "desktop";
-        profile = "nvidia";
-      };
     };
 
     # === Build System Function ===
@@ -75,13 +69,13 @@
       profile,
     }:
       nixpkgs.lib.nixosSystem {
-        inherit system;
-
         specialArgs = {
           inherit inputs username stateVersion hostname profile type;
         };
 
         modules = [
+          {nixpkgs.hostPlatform = system;}
+
           # System configuration
           ./hosts/${type}/${hostname}/configuration.nix
 

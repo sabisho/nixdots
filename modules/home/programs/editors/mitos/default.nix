@@ -9,7 +9,9 @@ in {
     ./languages.nix
   ];
 
-  home.packages = [
+  home.packages = with pkgs; [
+    alejandra
     mitos
+    tinymist
   ];
 }

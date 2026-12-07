@@ -8,7 +8,6 @@
     '';
 
     shellAliases = {
-      h = "hx";
       la = "eza --icons=always -a";
       lla = "eza --icons=always -la";
       ls = "eza --icons=always";
@@ -22,7 +21,6 @@
 
     shellAbbrs = {
       crr = "cargo run --release";
-      dfp = "cd ~/nixdots && jj desc && jj bookmark set main && jj new && jj git push --branch main; or echo 'Push cancelled'";
       ff = "fastfetch";
       ffn = "fastfetch -c none";
       fu = "nix flake update";
@@ -35,7 +33,6 @@
       nixup = "nh os boot --update --ask";
       of = "onefetch";
       tss = "freeze";
-      typ = "ttyper";
     };
 
     functions = {

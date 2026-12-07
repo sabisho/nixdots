@@ -1,8 +1,0 @@
-// Cursor Settings
-cursor {
-    // xcursor-theme "Bibata-Modern-Ice"
-    xcursor-theme "Adwaita"
-    xcursor-size 24
-    hide-when-typing
-    hide-after-inactive-ms 1000
-}

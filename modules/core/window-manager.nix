@@ -3,10 +3,6 @@
   pkgs,
   ...
 }: {
-  # programs.niri = {
-  #   enable = true;
-  # };
-
   imports = [inputs.umbriel.nixosModules.default];
 
   programs.umbriel.enable = true;

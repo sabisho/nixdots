@@ -1,8 +1,4 @@
 {
-  config,
-  inputs,
-  ...
-}: {
   imports = [
     ./config.nix
   ];
@@ -16,6 +12,15 @@
   };
 
   xdg.configFile."noctalia/templates/yomu-theme.toml.template" = {
-    source = config.lib.file.mkOutOfStoreSymlink "${config.home.homeDirectory}/nixdots/modules/home/programs/noctalia/templates/yomu-theme.toml.template";
+    source = ./templates/yomu-theme.toml.template;
+  };
+
+  xdg.configFile."noctalia/templates/papirus-colors.template" = {
+    source = ./templates/papirus-colors.template;
+  };
+
+  xdg.configFile."noctalia/templates/papirus-recolor.sh" = {
+    source = ./templates/papirus-recolor.sh;
+    executable = true;
   };
 }
