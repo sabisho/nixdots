@@ -18,9 +18,4 @@
   xdg.configFile."noctalia/templates/papirus-colors.template" = {
     source = ./templates/papirus-colors.template;
   };
-
-  xdg.configFile."noctalia/templates/papirus-recolor.sh" = {
-    source = ./templates/papirus-recolor.sh;
-    executable = true;
-  };
 }

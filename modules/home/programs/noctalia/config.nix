@@ -1,4 +1,11 @@
-{config, ...}: {
+{
+  config,
+  lib,
+  pkgs,
+  ...
+}: let
+  papirusRecolor = import ./papirus-recolor.nix {inherit pkgs;};
+in {
   programs.noctalia.settings = {
     backdrop.enabled = true;
 
@@ -202,7 +209,7 @@
         user.papirus = {
           input_path = "$XDG_CONFIG_HOME/noctalia/templates/papirus-colors.template";
           output_path = "$XDG_CONFIG_HOME/noctalia/papirus-colors";
-          post_hook = "bash $XDG_CONFIG_HOME/noctalia/templates/papirus-recolor.sh";
+          post_hook = lib.getExe papirusRecolor;
         };
       };
     };
